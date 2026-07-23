@@ -1,62 +1,37 @@
 # Blue Roses
 
-Лаунчер ботов для GTA5RP. Десктопное приложение на C# WPF с сервером управления.
+Бот-лаунчер для GTA5RP.
 
-## Возможности
+## Боты
 
-- 9 автоматизированных ботов (GymBot, CookingBot, CowBot, StroikaBot, DemorganBot, PortBot, PochtalyotBot, AntiAfkBot, ShahtaBot)
-- Система лицензий с подписками и пробным периодом
-- Автообновление клиента через GitHub Releases
-- Горячая клавиша F5 для запуска/остановки ботов
-- Тёмная и светлая тема
-- Звуковые эффекты и всплывающие уведомления
-- Статистика работы ботов
-- Админ-панель для управления лицензиями и версиями
-
-## Структура
-
-| Репозиторий | Описание |
+| Бот | Описание |
 |---|---|
-| [blueroses](https://github.com/itzrealman/blueroses) | Основной репозиторий (этот) |
-| [blueroses_bots](https://github.com/itzrealman/blueroses_bots) | Клиентская часть (C# WPF) |
-| [blueroses_server](https://github.com/itzrealman/blueroses_server) | Серверная часть (Node.js) |
+| GymBot | Автоматическая тренировка в спортзале |
+| CookingBot | Автоматическая готовка |
+| CowBot | Автоматическое доение коров |
+| StroikaBot | Автоматическая работа на стройке |
+| DemorganBot | Помощник в ДеМоргане |
+| PortBot | Автоматическая работа в порту |
+| PochtalyotBot | Автоматическая работа почтальоном |
+| AntiAfkBot | Защита от AFK-кика |
+| ShahtaBot | Автоматическая работа в шахте |
 
-## Сервер
+## Как начать
 
-Сервер развернут на Railway: `https://bluerosesserver-production.up.railway.app`
+1. Скачай последнюю версию с [релизов](https://github.com/itzrealman/blueroses/releases)
+2. Запусти `BlueRoses.exe`
+3. Активируй лицензию или запусти пробный период
+4. Нажми **F5** для запуска/остановки бота
 
-### Эндпоинты
+## Системные требования
 
-| Метод | Путь | Описание |
-|---|---|---|
-| GET | `/api/status` | Статус сервера и версии |
-| POST | `/api/validate` | Валидация лицензии |
-| GET | `/api/health` | Health check |
-| GET | `/api/update/download` | Скачать последнее обновление |
-| POST | `/api/admin/version` | Управление версией (требует admin key) |
-| POST | `/api/admin/upload` | Загрузить ZIP обновления |
-| POST | `/api/admin/unbind` | Отвязать HWID от лицензии |
-| GET | `/admin` | Админ-панель |
-| GET | `/check` | Проверка статуса лицензии |
+- Windows 10/11
+- Разрешение экрана 1920×1080
+- Игра GTA5RP (GTA5 Multiplayer)
 
-### Переменные окружения
+## Обновления
 
-| Переменная | Описание |
-|---|---|
-| `ADMIN_KEY` | Ключ доступа к админ-панели |
-| `CURRENT_VERSION` | Текущая версия клиента |
-| `MIN_VERSION` | Минимально допустимая версия |
-| `LATEST_VERSION` | Последняя доступная версия |
-| `DOWNLOAD_URL` | URL для скачивания обновления |
-| `MAINTENANCE_MODE` | Режим техработ (`true`/`false`) |
-
-## Сборка клиента
-
-```bash
-dotnet build BotLauncher.csproj
-```
-
-Требуется .NET 10 SDK.
+Лаунчер обновляется автоматически. При появлении новой версии нажми «Обновить» — загрузка и перезапуск произойдут сами.
 
 ## Контакты
 
